@@ -1,0 +1,28 @@
+Updated/new individual files are preserved with their original relative paths in this folder.
+
+Replace/add these files in the extracted original project, then delete the paths listed in REMOVE_FROM_ORIGINAL_PROJECT.txt.
+
+Updated/new files:
+.github/workflows/ci.yml
+.gitignore
+GITHUB_AUDIT.md
+README.md
+drizzle/migrations/0056_align_site_content_to_current_tools.sql
+drizzle/migrations/meta/0056_snapshot.json
+drizzle/migrations/meta/_journal.json
+package.json
+roadmap.md
+scripts/telegram_capture.py
+src/components/AppShell.tsx
+src/components/GlobalNotifier.tsx
+src/components/MaintenanceGate.tsx
+src/components/SplashScreen.tsx
+src/lib/site-content.functions.ts
+src/lib/site-content.ts
+src/lib/telegram-knowledge.ts
+src/routes/__root.tsx
+src/routes/_authenticated/site-editor.tsx
+src/routes/auth.tsx
+src/routes/tools.tsx
+tsconfig.json
+vitest.config.ts
